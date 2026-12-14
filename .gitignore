@@ -1,0 +1,19 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+kaggle.json
+*.log
+optimizer.pt
+scheduler.pt
+rng_state.pth
+replay_v37.csv
+replay_v37.jsonl
+/results/*_replay/
+/results/v40_recheck/
+
+# Place the official data locally in the root of the checkout.
+/train.csv
+/validation.csv
+/test.csv
+/sample_submission.csv

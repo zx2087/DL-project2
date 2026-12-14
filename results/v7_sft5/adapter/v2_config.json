@@ -1,0 +1,11 @@
+{
+  "prompt_version": "v7_official_only_1",
+  "official_only": true,
+  "prompt": "scratch",
+  "max_new_tokens": 128,
+  "mode": "sft",
+  "init": null,
+  "layout": "mixed",
+  "seed": 42,
+  "trainable_parameters": 964608
+}

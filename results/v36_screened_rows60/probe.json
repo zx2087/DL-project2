@@ -1,0 +1,1659 @@
+{
+  "settings": {
+    "init_sha256": "692ae2cd33219a654cdfecdae167570455e65c9072ca2fcd5f237088b6025f0b",
+    "seed": 3601,
+    "temperature": 0.8,
+    "group": 8,
+    "priority_limit": 30,
+    "target_ids": [
+      "train_0000",
+      "train_0005",
+      "train_0023",
+      "train_0033",
+      "train_0036",
+      "train_0047",
+      "train_0053",
+      "train_0055",
+      "train_0084",
+      "train_0086",
+      "train_0112",
+      "train_0114",
+      "train_0118",
+      "train_0130",
+      "train_0131",
+      "train_0142",
+      "train_0146",
+      "train_0147",
+      "train_0161",
+      "train_0175",
+      "train_0176",
+      "train_0177",
+      "train_0179",
+      "train_0181",
+      "train_0197",
+      "train_0200",
+      "train_0204",
+      "train_0205",
+      "train_0207",
+      "train_0211",
+      "train_0219",
+      "train_0224",
+      "train_0227",
+      "train_0232",
+      "train_0233",
+      "train_0234",
+      "train_0238",
+      "train_0239",
+      "train_0241",
+      "train_0253",
+      "train_0262",
+      "train_0270",
+      "train_0273",
+      "train_0276",
+      "train_0286",
+      "train_0299",
+      "train_0300",
+      "train_0302",
+      "train_0313",
+      "train_0316",
+      "train_0319",
+      "train_0324",
+      "train_0328",
+      "train_0337",
+      "train_0351",
+      "train_0353",
+      "train_0356",
+      "train_0364",
+      "train_0381",
+      "train_0382",
+      "train_0384",
+      "train_0385",
+      "train_0387",
+      "train_0388",
+      "train_0393",
+      "train_0396",
+      "train_0403",
+      "train_0404",
+      "train_0406",
+      "train_0407",
+      "train_0408",
+      "train_0411",
+      "train_0414",
+      "train_0448",
+      "train_0451",
+      "train_0453",
+      "train_0461",
+      "train_0468",
+      "train_0473",
+      "train_0477",
+      "train_0482",
+      "train_0483",
+      "train_0490",
+      "train_0521",
+      "train_0527",
+      "train_0528",
+      "train_0530",
+      "train_0533",
+      "train_0535",
+      "train_0539",
+      "train_0558",
+      "train_0565",
+      "train_0568",
+      "train_0569",
+      "train_0582",
+      "train_0586",
+      "train_0591",
+      "train_0596",
+      "train_0603",
+      "train_0609",
+      "train_0611",
+      "train_0612",
+      "train_0618",
+      "train_0629",
+      "train_0630",
+      "train_0635",
+      "train_0638",
+      "train_0640",
+      "train_0641",
+      "train_0653",
+      "train_0666",
+      "train_0671",
+      "train_0672",
+      "train_0675",
+      "train_0684",
+      "train_0703",
+      "train_0708",
+      "train_0709",
+      "train_0711",
+      "train_0713",
+      "train_0730",
+      "train_0737",
+      "train_0738",
+      "train_0780",
+      "train_0789",
+      "train_0791",
+      "train_0797",
+      "train_0801",
+      "train_0810",
+      "train_0812",
+      "train_0813",
+      "train_0816",
+      "train_0817",
+      "train_0828",
+      "train_0829",
+      "train_0831",
+      "train_0833",
+      "train_0841",
+      "train_0847",
+      "train_0848",
+      "train_0857",
+      "train_0861",
+      "train_0867",
+      "train_0893",
+      "train_0901",
+      "train_0906",
+      "train_0914",
+      "train_0917",
+      "train_0926",
+      "train_0930",
+      "train_0932",
+      "train_0934",
+      "train_0942",
+      "train_0943",
+      "train_0951",
+      "train_0953",
+      "train_0955",
+      "train_0957",
+      "train_0960",
+      "train_0965",
+      "train_0967",
+      "train_0968",
+      "train_0970",
+      "train_0974",
+      "train_0975",
+      "train_0976",
+      "train_0986",
+      "train_0987",
+      "train_1010",
+      "train_1015",
+      "train_1017",
+      "train_1033",
+      "train_1038",
+      "train_1049",
+      "train_1055",
+      "train_1058",
+      "train_1064",
+      "train_1071",
+      "train_1079",
+      "train_1081",
+      "train_1087",
+      "train_1091",
+      "train_1112",
+      "train_1113",
+      "train_1116",
+      "train_1125",
+      "train_1126",
+      "train_1133",
+      "train_1144",
+      "train_1147",
+      "train_1149",
+      "train_1158",
+      "train_1175",
+      "train_1199",
+      "train_1200",
+      "train_1201",
+      "train_1203",
+      "train_1210",
+      "train_1211",
+      "train_1229",
+      "train_1231",
+      "train_1235",
+      "train_1248",
+      "train_1262",
+      "train_1263",
+      "train_1267",
+      "train_1269",
+      "train_1271",
+      "train_1272",
+      "train_1278",
+      "train_1283",
+      "train_1285",
+      "train_1288",
+      "train_1289",
+      "train_1293",
+      "train_1298",
+      "train_1311",
+      "train_1312",
+      "train_1314",
+      "train_1321",
+      "train_1330",
+      "train_1332",
+      "train_1335",
+      "train_1342",
+      "train_1349",
+      "train_1351",
+      "train_1360",
+      "train_1370",
+      "train_1374",
+      "train_1389",
+      "train_1393",
+      "train_1415",
+      "train_1438",
+      "train_1453",
+      "train_1456",
+      "train_1457",
+      "train_1458",
+      "train_1461",
+      "train_1478",
+      "train_1480",
+      "train_1482",
+      "train_1489",
+      "train_1493",
+      "train_1496",
+      "train_1509",
+      "train_1517",
+      "train_1528",
+      "train_1534",
+      "train_1543",
+      "train_1545",
+      "train_1547",
+      "train_1550",
+      "train_1557",
+      "train_1558",
+      "train_1562",
+      "train_1576",
+      "train_1580",
+      "train_1581",
+      "train_1587",
+      "train_1609",
+      "train_1624",
+      "train_1628",
+      "train_1632",
+      "train_1645",
+      "train_1650",
+      "train_1653",
+      "train_1665",
+      "train_1671",
+      "train_1673",
+      "train_1674",
+      "train_1675",
+      "train_1680",
+      "train_1686",
+      "train_1689",
+      "train_1690",
+      "train_1691",
+      "train_1695",
+      "train_1708",
+      "train_1714",
+      "train_1719",
+      "train_1723",
+      "train_1734",
+      "train_1737",
+      "train_1738",
+      "train_1745",
+      "train_1746",
+      "train_1756",
+      "train_1761",
+      "train_1763",
+      "train_1766",
+      "train_1767",
+      "train_1772",
+      "train_1774",
+      "train_1779",
+      "train_1785",
+      "train_1786",
+      "train_1787",
+      "train_1789",
+      "train_1794",
+      "train_1795"
+    ]
+  },
+  "evidence": {
+    "examined": 300,
+    "greedy_miss_ids": [
+      "train_0005",
+      "train_0033",
+      "train_0055",
+      "train_0112",
+      "train_0131",
+      "train_0142",
+      "train_0181",
+      "train_0204",
+      "train_0211",
+      "train_0224",
+      "train_0227",
+      "train_0232",
+      "train_0233",
+      "train_0238",
+      "train_0270",
+      "train_0273",
+      "train_0286",
+      "train_0313",
+      "train_0328",
+      "train_0356",
+      "train_0364",
+      "train_0384",
+      "train_0387",
+      "train_0393",
+      "train_0407",
+      "train_0411",
+      "train_0448",
+      "train_0451",
+      "train_0461",
+      "train_0473",
+      "train_0477",
+      "train_0521",
+      "train_0528",
+      "train_0530",
+      "train_0533",
+      "train_0558",
+      "train_0565",
+      "train_0568",
+      "train_0586",
+      "train_0596",
+      "train_0603",
+      "train_0611",
+      "train_0612",
+      "train_0630",
+      "train_0638",
+      "train_0640",
+      "train_0672",
+      "train_0684",
+      "train_0703",
+      "train_0711",
+      "train_0797",
+      "train_0801",
+      "train_0810",
+      "train_0828",
+      "train_0831",
+      "train_0841",
+      "train_0847",
+      "train_0893",
+      "train_0901",
+      "train_0926",
+      "train_0932",
+      "train_0953",
+      "train_0955",
+      "train_0957",
+      "train_0970",
+      "train_0975",
+      "train_0976",
+      "train_0987",
+      "train_1010",
+      "train_1017",
+      "train_1058",
+      "train_1064",
+      "train_1087",
+      "train_1116",
+      "train_1125",
+      "train_1147",
+      "train_1149",
+      "train_1200",
+      "train_1203",
+      "train_1210",
+      "train_1229",
+      "train_1235",
+      "train_1248",
+      "train_1262",
+      "train_1269",
+      "train_1271",
+      "train_1298",
+      "train_1311",
+      "train_1312",
+      "train_1321",
+      "train_1335",
+      "train_1342",
+      "train_1349",
+      "train_1351",
+      "train_1393",
+      "train_1438",
+      "train_1456",
+      "train_1457",
+      "train_1480",
+      "train_1489",
+      "train_1496",
+      "train_1509",
+      "train_1534",
+      "train_1545",
+      "train_1557",
+      "train_1587",
+      "train_1624",
+      "train_1650",
+      "train_1671",
+      "train_1673",
+      "train_1674",
+      "train_1686",
+      "train_1714",
+      "train_1723",
+      "train_1737",
+      "train_1738",
+      "train_1745",
+      "train_1756",
+      "train_1772",
+      "train_1785",
+      "train_1787",
+      "train_1789",
+      "train_1795"
+    ],
+    "pilot": {
+      "train_0005": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0033": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0055": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0112": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0131": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0142": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 6,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0181": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0204": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0211": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0224": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0227": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0232": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0233": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0238": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0270": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0273": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0286": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0313": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0328": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0356": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0364": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0384": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0387": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0393": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0407": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 6,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0411": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0448": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0451": {
+        "correct": 1,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 6,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0461": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 5,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0473": {
+        "correct": 4,
+        "correct_product_and_final": 4,
+        "wrong_product_and_final": 3,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0477": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0521": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0528": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0530": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0533": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0558": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0565": {
+        "correct": 1,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0568": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0586": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0596": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 5,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0603": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0611": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0612": {
+        "correct": 4,
+        "correct_product_and_final": 4,
+        "wrong_product_and_final": 4,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0630": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0638": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0640": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0672": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0684": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0703": {
+        "correct": 4,
+        "correct_product_and_final": 4,
+        "wrong_product_and_final": 4,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0711": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0797": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0801": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0810": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0828": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0831": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0841": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0847": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0893": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0901": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0926": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0932": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0953": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0955": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0957": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0970": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0975": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0976": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0987": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1010": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1017": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1058": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 6,
+        "invalid": 2,
+        "truncated": 0
+      },
+      "train_1064": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1087": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1116": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1125": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1147": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1149": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1200": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1203": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1210": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 6,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1229": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1235": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1248": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 4,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1262": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1269": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1271": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1298": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1311": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1312": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1321": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1335": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1342": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1349": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 6,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1351": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1393": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1438": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1456": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1457": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1480": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1489": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1496": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1509": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1534": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1545": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 6,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1557": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1587": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1624": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1650": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1671": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1673": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1674": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1686": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1714": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1723": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1737": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1738": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1745": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1756": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1772": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1785": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1787": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 6,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1789": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1795": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      }
+    },
+    "confirmation": {
+      "train_0112": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0131": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0238": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 4,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0313": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0328": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0448": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0461": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 5,
+        "invalid": 3,
+        "truncated": 0
+      },
+      "train_0473": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0528": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0533": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0558": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 4,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0596": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0611": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0612": {
+        "correct": 6,
+        "correct_product_and_final": 6,
+        "wrong_product_and_final": 2,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0640": {
+        "correct": 4,
+        "correct_product_and_final": 4,
+        "wrong_product_and_final": 3,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_0672": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0684": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0703": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0801": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0828": {
+        "correct": 4,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 4,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0841": {
+        "correct": 4,
+        "correct_product_and_final": 4,
+        "wrong_product_and_final": 4,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0926": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0970": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_0975": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1116": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1125": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1210": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1229": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1248": {
+        "correct": 6,
+        "correct_product_and_final": 6,
+        "wrong_product_and_final": 1,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1321": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1335": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1349": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1393": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1489": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1496": {
+        "correct": 4,
+        "correct_product_and_final": 4,
+        "wrong_product_and_final": 4,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1534": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 6,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1671": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1673": {
+        "correct": 2,
+        "correct_product_and_final": 2,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1686": {
+        "correct": 6,
+        "correct_product_and_final": 6,
+        "wrong_product_and_final": 2,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1737": {
+        "correct": 4,
+        "correct_product_and_final": 4,
+        "wrong_product_and_final": 4,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1738": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 7,
+        "invalid": 1,
+        "truncated": 0
+      },
+      "train_1745": {
+        "correct": 1,
+        "correct_product_and_final": 1,
+        "wrong_product_and_final": 7,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1756": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1772": {
+        "correct": 0,
+        "correct_product_and_final": 0,
+        "wrong_product_and_final": 8,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1787": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 5,
+        "invalid": 0,
+        "truncated": 0
+      },
+      "train_1789": {
+        "correct": 3,
+        "correct_product_and_final": 3,
+        "wrong_product_and_final": 2,
+        "invalid": 2,
+        "truncated": 0
+      }
+    },
+    "replicated": 36,
+    "priority_ids": [
+      "train_0473",
+      "train_0640",
+      "train_1496",
+      "train_0612",
+      "train_1335",
+      "train_1673",
+      "train_1686",
+      "train_0238",
+      "train_0596",
+      "train_0684",
+      "train_0801",
+      "train_0841",
+      "train_1393",
+      "train_1534",
+      "train_1737",
+      "train_1248",
+      "train_0448",
+      "train_0926",
+      "train_1125",
+      "train_1671",
+      "train_0131",
+      "train_0313",
+      "train_0533",
+      "train_0558",
+      "train_0611",
+      "train_0672",
+      "train_0828",
+      "train_0970",
+      "train_0975",
+      "train_1116"
+    ]
+  }
+}

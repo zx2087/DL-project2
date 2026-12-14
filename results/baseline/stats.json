@@ -1,0 +1,15 @@
+{
+  "trainable_parameters": 540672,
+  "seconds": 312.8279999999795,
+  "peak_allocated_gib": 1.183133602142334,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "steps": 150,
+  "seed": 42,
+  "rank": 8,
+  "targets": "q_proj,v_proj",
+  "group": 4,
+  "temperature": 0.9,
+  "beta": 0.02,
+  "reward": "baseline",
+  "lr": 2e-05
+}

@@ -1,0 +1,85 @@
+{
+  "runs": [
+    {
+      "adapter": "results\\v37_rollout_reuse120\\reuse\\checkpoint-80",
+      "step": 0,
+      "correct": 282,
+      "all": 0.94,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.82,
+      "add_mul": 1.0,
+      "mul_sub": 0.64,
+      "invalid": 1
+    },
+    {
+      "adapter": "results\\v82_anchor_projection\\checkpoint-20",
+      "step": 20,
+      "correct": 281,
+      "all": 0.9366666666666666,
+      "easy": 1.0,
+      "medium": 0.99,
+      "hard": 0.82,
+      "add_mul": 0.98,
+      "mul_sub": 0.64,
+      "invalid": 1,
+      "gained": 0,
+      "lost": 1
+    },
+    {
+      "adapter": "results\\v82_anchor_projection\\checkpoint-40",
+      "step": 40,
+      "correct": 281,
+      "all": 0.9366666666666666,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.81,
+      "add_mul": 1.0,
+      "mul_sub": 0.62,
+      "invalid": 1,
+      "gained": 0,
+      "lost": 1
+    },
+    {
+      "adapter": "results\\v82_anchor_projection\\checkpoint-60",
+      "step": 60,
+      "correct": 282,
+      "all": 0.94,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.82,
+      "add_mul": 1.0,
+      "mul_sub": 0.64,
+      "invalid": 0,
+      "gained": 1,
+      "lost": 1
+    }
+  ],
+  "best": {
+    "adapter": "results\\v37_rollout_reuse120\\reuse\\checkpoint-80",
+    "step": 0,
+    "correct": 282,
+    "all": 0.94,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.82,
+    "add_mul": 1.0,
+    "mul_sub": 0.64,
+    "invalid": 1
+  },
+  "complete": true,
+  "audit": {
+    "anchor_rollouts": 0,
+    "target_rollouts": 0,
+    "sampled_groups": 120,
+    "anchor_correct": {
+      "easy_add": 8,
+      "easy_sub": 8,
+      "medium_mul": 8,
+      "medium_add_mul": 8
+    },
+    "protected_directions": 4,
+    "projection_steps": 60,
+    "removed_update_fraction_sum": 3.8030000515282154
+  }
+}

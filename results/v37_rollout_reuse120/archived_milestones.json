@@ -1,0 +1,17 @@
+[
+  {
+    "step": 40,
+    "sha256": "4a0be2413087271cd7c7a2d024d3fd530c7b0d4a96f9979a37e12d31c253cfb9",
+    "validation_correct": 281
+  },
+  {
+    "step": 80,
+    "sha256": "2fcc089de5a001c26bd70885721714cf79b5960b6f99c4a9f9a814fa2bb2c3ad",
+    "validation_correct": 282
+  },
+  {
+    "step": 120,
+    "sha256": "094313e7b545d9f798685f6203fbf240759f53b10740df74f05f371553a40158",
+    "validation_correct": 282
+  }
+]

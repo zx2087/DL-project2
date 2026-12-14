@@ -1,0 +1,15 @@
+{
+  "prompt_version": "v9_scaled_scratch_1",
+  "official_only": true,
+  "prompt": "scratch",
+  "mode": "grpo",
+  "init": "results\\v25_coverage300\\coverage\\checkpoint-200",
+  "layout": "mixed",
+  "max_new_tokens": 128,
+  "reward": "product_reward",
+  "curriculum": "v37_rollout_reuse",
+  "seed": 42,
+  "trainable_parameters": 964608,
+  "step": 120,
+  "num_iterations": 2
+}

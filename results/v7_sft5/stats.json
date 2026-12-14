@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v7_official_only_1",
+  "official_only": true,
+  "prompt": "scratch",
+  "max_new_tokens": 128,
+  "mode": "sft",
+  "init": null,
+  "layout": "mixed",
+  "seed": 42,
+  "trainable_parameters": 964608,
+  "seconds": 317.14000000001397,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "peak_allocated_gib": 3.6537790298461914,
+  "arguments": {
+    "mode": "sft",
+    "output": "results/v7_sft5",
+    "init": null,
+    "checkpointing": false,
+    "layout": "mixed",
+    "prompt": "scratch",
+    "seed": 42,
+    "lr": 0.0003,
+    "focus": false,
+    "epochs": 5.0,
+    "batch": 8,
+    "accum": 2
+  }
+}

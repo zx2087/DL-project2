@@ -1,0 +1,9 @@
+{
+  "overall_correct": 282,
+  "first_product_correct": 33,
+  "final_correct": 32,
+  "final_errors": 18,
+  "wrong_first_product": 16,
+  "unreadable_first_product": 1,
+  "wrong_subtraction": 1
+}

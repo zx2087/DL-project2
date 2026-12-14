@@ -1,0 +1,212 @@
+"""Focus GRPO on add-after-multiply examples while keeping the V9 prompt and parser."""
+
+import argparse
+import gc
+import json
+import re
+import time
+from pathlib import Path
+
+import arithmetic_v9 as v9
+
+TARGET = re.compile(r"(\d+)\s*\+\s*(\d+)\s*\*\s*(\d+)")
+PRODUCT_SUB = re.compile(r"(\d+)\s*\*\s*(\d+)\s*-\s*(\d+)")
+EQUATION = re.compile(
+    r"(?:[A-Za-z][A-Za-z ]*:\s*|\d+[.)]\s*)?"
+    r"([+-]?\d+)\s*([*×+])\s*([+-]?\d+)\s*=\s*([+-]?\d+)"
+)
+
+
+def ordered_reward(completions, answer, expression, **kwargs):
+    scores = v9.format_reward(completions, answer)
+    for i, (text, gold, expr) in enumerate(zip(completions, answer, expression)):
+        target = TARGET.fullmatch(expr)
+        if target is None or scores[i] == 0:
+            continue
+
+        a, b, c = map(int, target.groups())
+        products = set()
+        linked = False
+        for line in text.splitlines():
+            match = EQUATION.fullmatch(line.strip())
+            if match is None:
+                continue
+            left, op, right, result = match.groups()
+            left, right, result = int(left), int(right), int(result)
+            if op in ("*", "×") and (left, right) in ((b, c), (c, b)):
+                products.add(result)
+            elif op == "+" and result == int(gold):
+                linked |= (left == a and right in products) or (right == a and left in products)
+
+        if linked:
+            scores[i] += 0.20 if scores[i] >= 1 else 0.10
+        elif products and scores[i] >= 1:
+            scores[i] += 0.10
+    return scores
+
+
+
+def strict_finish_reward(completions, answer, expression, **kwargs):
+    scores = ordered_reward(completions, answer, expression, **kwargs)
+    for i, (text, gold) in enumerate(zip(completions, answer)):
+        prediction = v9.parse_answer(text)
+        if prediction == v9.INVALID:
+            scores[i] = 0.0
+        elif prediction != int(gold):
+            scores[i] = 0.05
+    return scores
+
+
+def find_start_adapter():
+    import hashlib
+
+    verified = "65a602c487593030ae3295874368e5c7ba202a91dfd2de440b2997c3305c7bd9"
+    for log in sorted(Path("results").rglob("validation.jsonl")):
+        folder = log.parent
+        meta_path = folder / "v2_config.json"
+        if not (folder / "adapter_model.safetensors").is_file() or not meta_path.is_file():
+            continue
+        contents = log.read_bytes().replace(b"\r\n", b"\n").strip()
+        if hashlib.sha256(contents).hexdigest() != verified:
+            continue
+        meta = json.loads(meta_path.read_text())
+        if meta.get("reward") == "strict_finish_reward" and meta.get("official_only") is True:
+            return folder
+    raise SystemExit(
+        "Could not locate the verified 89.67% V11 adapter. "
+        "Run again with --init pointing to its checkpoint or adapter directory."
+    )
+
+
+def train(a, output):
+    import torch
+    from datasets import Dataset
+    from transformers import TrainerCallback
+    from trl import GRPOConfig, GRPOTrainer
+
+    original = v9.train_rows()
+    focus = [row for row in original if TARGET.fullmatch(row["expression"])]
+    hard_focus = [r for r in original if PRODUCT_SUB.fullmatch(r["expression"])]
+    data = original + focus + hard_focus * 2
+    print(f"Training prompts: {len(data)}, add-after-multiply: {len(focus) * 2}, multiply-before-subtract: {len(hard_focus) * 3}", flush=True)
+    a.prompt = "scratch"
+    a.layout = "mixed"
+    a.init = str(a.init)
+    model, tok, bf16, count = v9.setup(a)
+    ds = Dataset.from_list([
+        {"prompt": v9.render_prompt(tok, r["expression"]),
+         "answer": int(r["answer"]), "expression": r["expression"]}
+        for r in data
+    ])
+    meta = {
+        "prompt_version": v9.PROMPT_VERSION, "official_only": True, "prompt": a.prompt,
+        "max_new_tokens": 128, "mode": "grpo", "init": a.init, "layout": a.layout,
+        "reward": "strict_finish_reward", "seed": a.seed, "trainable_parameters": count,
+    }
+
+    class SaveMetadata(TrainerCallback):
+        def on_save(self, args, state, control, **kwargs):
+            path = output / f"checkpoint-{state.global_step}" / "v2_config.json"
+            v9.write_json(path, {**meta, "step": state.global_step})
+
+    config = GRPOConfig(
+        output_dir=str(output), max_steps=a.steps, per_device_train_batch_size=2,
+        gradient_accumulation_steps=a.group, num_generations=a.group, max_prompt_length=256,
+        max_completion_length=128, learning_rate=a.lr, temperature=.8, top_p=1., top_k=None,
+        beta=0., loss_type="bnpo", scale_rewards=False, reward_weights=[1., 0.],
+        mask_truncated_completions=True, fp16=not bf16, bf16=bf16,
+        gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False},
+        use_vllm=False, logging_steps=10, save_strategy="steps", save_steps=a.every,
+        save_total_limit=3, report_to="none", remove_unused_columns=False, seed=a.seed,
+    )
+    trainer = GRPOTrainer(
+        model=model, args=config, processing_class=tok,
+        reward_funcs=[strict_finish_reward, v9.exact_reward], train_dataset=ds,
+        callbacks=[SaveMetadata()],
+    )
+    start = time.monotonic()
+    trainer.train()
+    elapsed = time.monotonic() - start
+    adapter = output / "adapter"
+    trainer.save_model(str(adapter))
+    tok.save_pretrained(str(adapter))
+    v9.write_json(adapter / "v2_config.json", {**meta, "step": trainer.state.global_step})
+    v9.write_json(output / "stats.json", {**meta, "steps": trainer.state.global_step,
+        "lr": a.lr, "group": a.group, "focus_repeats": {"add_mul": 2, "mul_sub": 3}, "seconds": elapsed,
+        "gpu": torch.cuda.get_device_name() if torch.cuda.is_available() else "CPU"})
+    v9.write_json(output / "history.json", trainer.state.log_history)
+
+
+def grade(path):
+    labels = {r["id"]: r for r in v9.rows(v9.ROOT / "validation.csv")}
+    saved = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+    predictions = {r["id"]: r["completion"] for r in saved}
+    if len(saved) != len(labels) or predictions.keys() != labels.keys():
+        raise ValueError(f"Prediction IDs do not match the complete validation set: {path}")
+    groups = {k: [] for k in ("all", "easy", "medium", "hard", "add_mul", "mul_sub")}
+    invalid = 0
+    for key, row in labels.items():
+        answer = v9.parse_answer(predictions[key])
+        correct = answer == int(row["answer"])
+        invalid += answer == v9.INVALID
+        groups["all"].append(correct)
+        groups[row["difficulty"]].append(correct)
+        if TARGET.fullmatch(row["expression"]):
+            groups["add_mul"].append(correct)
+        if PRODUCT_SUB.fullmatch(row["expression"]):
+            groups["mul_sub"].append(correct)
+    return {**{k: sum(v) / len(v) for k, v in groups.items()}, "invalid": invalid}
+
+
+def evaluate(adapter, destination):
+    v9.predict(argparse.Namespace(adapter=str(adapter), prompt="scratch", data="validation.csv",
+                                  output=str(destination), batch=4, limit_per_level=0))
+    return grade(destination.with_suffix(".jsonl"))
+
+
+def main():
+    import torch
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--init", type=Path)
+    parser.add_argument("--output", type=Path, default=Path("results/v12_mul_sub60"))
+    parser.add_argument("--steps", type=int, default=60)
+    parser.add_argument("--every", type=int, default=20)
+    parser.add_argument("--group", type=int, choices=(4, 8, 16), default=8)
+    parser.add_argument("--lr", type=float, default=5e-6)
+    parser.add_argument("--seed", type=int, default=42)
+    args = parser.parse_args()
+    if args.init is None:
+        args.init = find_start_adapter()
+    print(f"Starting adapter: {args.init}", flush=True)
+    meta = json.loads((args.init / "v2_config.json").read_text())
+    if meta.get("prompt_version") != v9.PROMPT_VERSION or meta.get("mode") != "grpo":
+        parser.error("Select a trained V9 GRPO adapter as --init.")
+    if args.steps < 1 or args.every < 1:
+        parser.error("--steps and --every must be positive.")
+    output = args.output
+    output.mkdir(parents=True, exist_ok=False)
+    train(args, output)
+    gc.collect()
+    torch.cuda.empty_cache()
+
+    checkpoints = sorted(output.glob("checkpoint-*"), key=lambda p: int(p.name.split("-")[-1]))
+    candidates = [p for p in checkpoints if int(p.name.split("-")[-1]) < args.steps]
+    candidates.append(output / "adapter")
+    initial = Path(args.init)
+    baseline = initial / "validation.jsonl"
+    if not baseline.is_file():
+        baseline = initial.parent / "validation.jsonl"
+    start = grade(baseline) if baseline.is_file() else evaluate(initial, output / "start_validation.csv")
+    results = [dict(adapter=str(initial), **start)]
+    for adapter in candidates:
+        result = evaluate(adapter, adapter / "validation.csv")
+        results.append(dict(adapter=str(adapter), **result))
+
+    best = max(results, key=lambda row: row["all"])
+    v9.write_json(output / "comparison.json", {"best": best, "runs": results})
+    print(json.dumps({"best": best, "runs": results}, indent=2), flush=True)
+
+
+if __name__ == "__main__":
+    main()

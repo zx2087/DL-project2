@@ -1,0 +1,152 @@
+{
+  "best": {
+    "arm": "v25",
+    "step": 0,
+    "adapter": "results\\v25_coverage300\\coverage\\checkpoint-200",
+    "all": 0.9366666666666666,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.82,
+    "add_mul": 0.98,
+    "mul_sub": 0.64,
+    "invalid": 1,
+    "correct": 281,
+    "mul_sub_first_correct": 34
+  },
+  "v28_control": [
+    {
+      "arm": "control",
+      "step": 20,
+      "adapter": "results\\v28_place_value60\\control\\checkpoint-20",
+      "all": 0.9333333333333333,
+      "easy": 1.0,
+      "medium": 0.99,
+      "hard": 0.81,
+      "add_mul": 0.98,
+      "mul_sub": 0.62,
+      "invalid": 1,
+      "correct": 280,
+      "mul_sub_first_correct": 33,
+      "gained": 0,
+      "lost": 1,
+      "first_gained": 0,
+      "first_lost": 1
+    },
+    {
+      "arm": "control",
+      "step": 40,
+      "adapter": "results\\v28_place_value60\\control\\checkpoint-40",
+      "all": 0.9366666666666666,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.81,
+      "add_mul": 1.0,
+      "mul_sub": 0.62,
+      "invalid": 1,
+      "correct": 281,
+      "mul_sub_first_correct": 33,
+      "gained": 1,
+      "lost": 1,
+      "first_gained": 0,
+      "first_lost": 1
+    },
+    {
+      "arm": "control",
+      "step": 60,
+      "adapter": "results\\v28_place_value60\\control\\checkpoint-60",
+      "all": 0.9366666666666666,
+      "easy": 1.0,
+      "medium": 0.99,
+      "hard": 0.82,
+      "add_mul": 0.98,
+      "mul_sub": 0.64,
+      "invalid": 1,
+      "correct": 281,
+      "mul_sub_first_correct": 33,
+      "gained": 1,
+      "lost": 1,
+      "first_gained": 0,
+      "first_lost": 1
+    }
+  ],
+  "runs": [
+    {
+      "arm": "v25",
+      "step": 0,
+      "adapter": "results\\v25_coverage300\\coverage\\checkpoint-200",
+      "all": 0.9366666666666666,
+      "easy": 1.0,
+      "medium": 0.99,
+      "hard": 0.82,
+      "add_mul": 0.98,
+      "mul_sub": 0.64,
+      "invalid": 1,
+      "correct": 281,
+      "mul_sub_first_correct": 34
+    },
+    {
+      "arm": "screened",
+      "step": 20,
+      "adapter": "results\\v36_screened_rows60\\screened\\checkpoint-20",
+      "all": 0.9333333333333333,
+      "easy": 1.0,
+      "medium": 0.99,
+      "hard": 0.81,
+      "add_mul": 0.98,
+      "mul_sub": 0.62,
+      "invalid": 1,
+      "correct": 280,
+      "mul_sub_first_correct": 33,
+      "gained": 0,
+      "lost": 1,
+      "first_gained": 0,
+      "first_lost": 1
+    },
+    {
+      "arm": "screened",
+      "step": 40,
+      "adapter": "results\\v36_screened_rows60\\screened\\checkpoint-40",
+      "all": 0.9333333333333333,
+      "easy": 1.0,
+      "medium": 0.99,
+      "hard": 0.81,
+      "add_mul": 0.98,
+      "mul_sub": 0.62,
+      "invalid": 1,
+      "correct": 280,
+      "mul_sub_first_correct": 33,
+      "gained": 0,
+      "lost": 1,
+      "first_gained": 0,
+      "first_lost": 1
+    },
+    {
+      "arm": "screened",
+      "step": 60,
+      "adapter": "results\\v36_screened_rows60\\screened\\checkpoint-60",
+      "all": 0.9366666666666666,
+      "easy": 1.0,
+      "medium": 0.99,
+      "hard": 0.82,
+      "add_mul": 0.98,
+      "mul_sub": 0.64,
+      "invalid": 1,
+      "correct": 281,
+      "mul_sub_first_correct": 33,
+      "gained": 1,
+      "lost": 1,
+      "first_gained": 0,
+      "first_lost": 1
+    }
+  ],
+  "reward_audit": {
+    "mul_sub": {
+      "groups": 60,
+      "exact_mixed": 39
+    },
+    "other": {
+      "groups": 60,
+      "exact_mixed": 19
+    }
+  }
+}

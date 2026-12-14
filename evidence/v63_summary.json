@@ -1,0 +1,13 @@
+{
+  "adapter_sha256": "2fcc089de5a001c26bd70885721714cf79b5960b6f99c4a9f9a814fa2bb2c3ad",
+  "seed": 6301,
+  "temperature": 0.8,
+  "samples_per_miss": 8,
+  "target_count": 50,
+  "greedy_correct": 32,
+  "greedy_misses": 18,
+  "misses_with_any_correct_final": 10,
+  "misses_with_both_steps_correct": 10,
+  "misses_with_first_but_no_correct_final": 0,
+  "misses_without_correct_first": 8
+}

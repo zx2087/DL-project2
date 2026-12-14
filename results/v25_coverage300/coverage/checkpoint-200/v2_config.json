@@ -1,0 +1,14 @@
+{
+  "prompt_version": "v9_scaled_scratch_1",
+  "official_only": true,
+  "prompt": "scratch",
+  "mode": "grpo",
+  "init": "results\\v20_product_curriculum40\\screened\\checkpoint-20",
+  "layout": "mixed",
+  "max_new_tokens": 128,
+  "reward": "product_reward",
+  "curriculum": "v25_full_mul_sub",
+  "seed": 42,
+  "trainable_parameters": 964608,
+  "step": 200
+}

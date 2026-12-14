@@ -1,0 +1,79 @@
+{
+  "runs": [
+    {
+      "adapter": "results\\v79_long_grpo\\checkpoint-640",
+      "step": 0,
+      "correct": 282,
+      "all": 0.94,
+      "easy": 0.99,
+      "medium": 0.99,
+      "hard": 0.84,
+      "add_mul": 1.0,
+      "mul_sub": 0.68,
+      "invalid": 0
+    },
+    {
+      "adapter": "results\\v80_repair_grpo\\checkpoint-20",
+      "step": 20,
+      "correct": 278,
+      "all": 0.9266666666666666,
+      "easy": 0.99,
+      "medium": 0.98,
+      "hard": 0.81,
+      "add_mul": 0.98,
+      "mul_sub": 0.62,
+      "invalid": 1,
+      "gained": 0,
+      "lost": 4
+    },
+    {
+      "adapter": "results\\v80_repair_grpo\\checkpoint-40",
+      "step": 40,
+      "correct": 280,
+      "all": 0.9333333333333333,
+      "easy": 0.99,
+      "medium": 0.98,
+      "hard": 0.83,
+      "add_mul": 0.98,
+      "mul_sub": 0.66,
+      "invalid": 1,
+      "gained": 1,
+      "lost": 3
+    },
+    {
+      "adapter": "results\\v80_repair_grpo\\checkpoint-80",
+      "step": 80,
+      "correct": 280,
+      "all": 0.9333333333333333,
+      "easy": 0.99,
+      "medium": 0.99,
+      "hard": 0.82,
+      "add_mul": 1.0,
+      "mul_sub": 0.64,
+      "invalid": 0,
+      "gained": 0,
+      "lost": 2
+    }
+  ],
+  "best": {
+    "adapter": "results\\v79_long_grpo\\checkpoint-640",
+    "step": 0,
+    "correct": 282,
+    "all": 0.94,
+    "easy": 0.99,
+    "medium": 0.99,
+    "hard": 0.84,
+    "add_mul": 1.0,
+    "mul_sub": 0.68,
+    "invalid": 0
+  },
+  "complete": true,
+  "audit": {
+    "anchor_rollouts": 0,
+    "target_rollouts": 0,
+    "sampled_groups": 160,
+    "easy_medium_rollouts": 768,
+    "hard_rollouts": 512,
+    "nonzero_easy_medium_advantages": 136
+  }
+}

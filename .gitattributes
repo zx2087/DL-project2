@@ -1,0 +1,5 @@
+* text=auto
+submission_v37_native.csv -text
+results/**/*.json -text
+*.safetensors binary
+*.pdf binary
