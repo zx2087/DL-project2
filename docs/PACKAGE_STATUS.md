@@ -2,12 +2,35 @@
 
 ## Adapter files
 
-- **V37** · `results/v37_rollout_reuse120/reuse/checkpoint-80/` · Recorded weight SHA-256 matched.
-- **V25** · `results/v25_coverage300/coverage/checkpoint-200/` · Recorded weight SHA-256 matched.
-- **V20** · `results/v20_product_curriculum40/screened/checkpoint-20/` · Recorded weight SHA-256 matched.
+The adapter weights at these checkpoints matched their recorded SHA-256 hashes.
 
-The archived CSV was checked for its byte hash and 600 unique IDs. The result of a new BF16 inference replay is pending.
+- **V37 step 80** · `results/v37_rollout_reuse120/reuse/checkpoint-80/`
+- **V25 step 200** · `results/v25_coverage300/coverage/checkpoint-200/`
+- **V20 step 20** · `results/v20_product_curriculum40/screened/checkpoint-20/`
 
-The original V78 plan is included.
+## V37 inference replay
 
-The official CSV datasets are installed locally using the course download instructions. The exact command lines for the earliest training stages can be cross-checked against their original run records where noted in the guide. The report copy has a pending public repository URL.
+The native-BF16 audit passed on December 14, 2026. The V37 step-80 LoRA
+adapter contains 964,608 parameters, below the 1,000,000-parameter limit.
+
+The replay reproduced the archived validation accuracy of **94.00%**
+overall, with **100.00%** on easy, **100.00%** on medium, and **82.00%**
+on hard questions.
+
+All **600 test predictions** matched the [archived V37 submission](../submission_v37_native.csv)
+row for row by `id` and `answer`. The replay reproduced the same single
+invalid answer, recorded as `-999999`. The archived CSV also passed its
+SHA-256 check and matched the official test file's ID order.
+
+See the [audit results](../evidence/v37_bf16_replay/audit.json) and
+[runtime environment](../evidence/v37_bf16_replay/environment.json).
+To repeat the audit, run `python audit_v37.py` on a CUDA GPU with native
+BF16 support.
+
+## Reproduction files
+
+Obtain the official CSV datasets using the course download instructions.
+The [reproduction guide](REPRODUCE.md) records the available checkpoints
+and the gaps in the early-stage training records. The original V78 plan is
+included. The [project report](../report/Project_2_Report.pdf) contains the
+public GitHub URL and the coding-tool disclosure.

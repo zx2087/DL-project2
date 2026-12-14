@@ -6,7 +6,7 @@ We fine-tuned Qwen2.5-0.5B-Instruct on the official integer arithmetic training 
 
 ## Setup
 
-Use a BF16-capable NVIDIA GPU with a CUDA-enabled PyTorch installation. The reported V37 run used an RTX 5070 Laptop GPU. Install the pinned Python dependencies after configuring PyTorch.
+Use a BF16-capable NVIDIA GPU with a CUDA-enabled PyTorch installation. The reported V37 run used an RTX 5070 Laptop GPU. Install the pinned Python dependencies after configuring PyTorch. The audit records the actual Python, PyTorch, CUDA build, and GPU used for each replay.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -26,10 +26,21 @@ python verify_release.py --replay replay_v37.csv
 
 The inference entry point uses a fixed prompt, one greedy completion per row, a 128-token cap, and batches of four. The replay uses a separate output file. SHA-256 checks the adapter file against the recorded checkpoint. The final command compares the replay and archived predictions row by row.
 
+## Record a native-BF16 audit
+
+```bash
+python audit_v37.py
+```
+
+This runs validation in native BF16, generates a fresh test CSV with the original inference entry point, and compares the 600 rows to the archive. Each run saves `environment.json`, `audit.json`, `validation.metrics.json` when validation completes, and `run.log` under a new `results/v37_bf16_audit_*` directory. A `passed` status requires both the archived validation metrics and test predictions to match. See [package status](docs/PACKAGE_STATUS.md) for the last verified state.
+
+To check a copy of the selected Kaggle submission, save the file separately and run `python verify_release.py --replay kaggle_selected.csv`. This compares its `id,answer` rows with the archive.
+
 ## Training and evidence
 
 - [Reproduction guide](docs/REPRODUCE.md) gives the V25-to-V37 continuation and the earlier training stages.
-- [Archived-results notebook](notebooks/reproduce_results.ipynb) reads the saved run records and plots the training reward. The GPU replay commands are separate.
+- [Archived-results notebook](notebooks/reproduce_results.ipynb) reads the saved run records and plots the training reward.
+- [GPU audit notebook](notebooks/run_bf16_audit.ipynb) runs the live validation and inference audit on a BF16 GPU.
 - [Project report](report/Project_2_Report.pdf) describes the adapter, reward, screening, comparisons, and remaining errors.
 
 We used OpenAI ChatGPT for coding assistance, review of experiment logs, and editing the report. The course handout and technical references are cited in the report.

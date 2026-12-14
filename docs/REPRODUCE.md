@@ -38,17 +38,32 @@ The archived V7 command can be reconstructed from `results/v7_sft5/stats.json`.
 python arithmetic_v7.py sft --output results/v7_sft5_replay --layout mixed --seed 42 --lr 0.0003 --epochs 5 --batch 8 --accum 2
 ```
 
-The earlier training sequence used the V7 SFT warm start, V9 format GRPO, V10 focus, V11 finish, V12 multiplication/subtraction, V13 product reward, V15 mixed training, V20 screening, and V25 coverage. The source scripts are in the checkout root. V10 starts from the V9 GRPO adapter. V11 through V15 can be supplied their recorded initialization using `--init`. The scripts' fallback checkpoint searches depend on matching archived validation traces and metadata. Exact early-run command lines should be taken from their original run records.
+The earlier training sequence used the V7 SFT warm start, V9 format GRPO, V10 focus, V11 finish, V12 multiplication/subtraction, V13 product reward, V15 mixed training, V20 screening, and V25 coverage. The checkout contains the source scripts and the saved V7, V20, V25, and V37 adapters. V9–V15 exact launch commands and intermediate weights are missing from this archive.
 
-The archived V20 run starts at `results/v15_mixed120/adapter`. Its screened step-20 checkpoint initializes V25.
+| Stage | Entry point | Input checkpoint expected by the code |
+|:---|:---|:---|
+| V9 | `arithmetic_v9.py grpo` | V7 SFT warm-start adapter |
+| V10 | `v10_focus.py` | `results/v9_format100/adapter` |
+| V11 | `v11_finish.py` | Selected V10 adapter |
+| V12 | `v12_mul_sub.py` | Selected V11 adapter |
+| V13 | `v13_product.py` | Selected V12 adapter |
+| V15 | `v15_mixed.py` | Selected V13 adapter |
+| V20 | `v20_product_curriculum.py` | `results/v15_mixed120/adapter` |
+
+V11 through V15 accept an explicit `--init` path. Their fallback searches require matching archived validation traces and metadata. Use the original run records to recover exact options. The V20 command below requires the original V15 adapter.
 
 ```bash
 python v20_product_curriculum.py --init results/v15_mixed120/adapter --output results/v20_replay
+```
+
+To continue directly from the **included V20 checkpoint**, use these commands.
+
+```bash
 python verify_release.py --checkpoint v20
 python v25_coverage.py --output results/v25_replay
 ```
 
-V25 expects the archived V20 adapter at its recorded default path. Later commands enforce the recorded checkpoint digest. Re-run outputs should be compared to the recorded adapter before being used as drop-in initialization.
+V25 uses the archived V20 step-20 adapter at its recorded default path. Later commands enforce the recorded checkpoint digest. Compare replay outputs against that digest before using them as drop-in initialization.
 
 ## Other reported experiments
 

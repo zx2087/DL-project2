@@ -11,6 +11,7 @@ replay_v37.csv
 replay_v37.jsonl
 /results/*_replay/
 /results/v40_recheck/
+/results/v37_bf16_audit_*/
 
 # Place the official data locally in the root of the checkout.
 /train.csv
