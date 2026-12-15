@@ -1,0 +1,54 @@
+{
+  "best": {
+    "adapter": "results\\v15_mixed120\\adapter",
+    "all": 0.9333333333333333,
+    "easy": 0.99,
+    "medium": 0.99,
+    "hard": 0.82,
+    "add_mul": 0.98,
+    "mul_sub": 0.64,
+    "invalid": 1
+  },
+  "runs": [
+    {
+      "adapter": "results\\v13_product60\\adapter",
+      "all": 0.9166666666666666,
+      "easy": 0.97,
+      "medium": 0.97,
+      "hard": 0.81,
+      "add_mul": 0.98,
+      "mul_sub": 0.62,
+      "invalid": 2
+    },
+    {
+      "adapter": "results\\v15_mixed120\\checkpoint-60",
+      "all": 0.9266666666666666,
+      "easy": 0.98,
+      "medium": 0.98,
+      "hard": 0.82,
+      "add_mul": 0.98,
+      "mul_sub": 0.64,
+      "invalid": 1
+    },
+    {
+      "adapter": "results\\v15_mixed120\\checkpoint-90",
+      "all": 0.93,
+      "easy": 0.99,
+      "medium": 0.98,
+      "hard": 0.82,
+      "add_mul": 0.98,
+      "mul_sub": 0.64,
+      "invalid": 1
+    },
+    {
+      "adapter": "results\\v15_mixed120\\adapter",
+      "all": 0.9333333333333333,
+      "easy": 0.99,
+      "medium": 0.99,
+      "hard": 0.82,
+      "add_mul": 0.98,
+      "mul_sub": 0.64,
+      "invalid": 1
+    }
+  ]
+}

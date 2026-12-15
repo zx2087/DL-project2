@@ -1,0 +1,22 @@
+{
+  "prompt_version": "v9_scaled_scratch_1",
+  "official_only": true,
+  "prompt": "scratch",
+  "max_new_tokens": 128,
+  "mode": "grpo",
+  "init": "results\\v13_product60\\adapter",
+  "layout": "mixed",
+  "reward": "product_reward",
+  "curriculum": "mixed_exact",
+  "seed": 42,
+  "trainable_parameters": 964608,
+  "steps": 120,
+  "lr": 5e-06,
+  "group": 8,
+  "mean_focus_repeats": {
+    "add_mul": 2,
+    "mul_sub": 3
+  },
+  "seconds": 923.5469999999041,
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU"
+}

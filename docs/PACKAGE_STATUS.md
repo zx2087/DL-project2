@@ -7,6 +7,12 @@ The adapter weights at these checkpoints matched their recorded SHA-256 hashes.
 - **V37 step 80** · `results/v37_rollout_reuse120/reuse/checkpoint-80/`
 - **V25 step 200** · `results/v25_coverage300/coverage/checkpoint-200/`
 - **V20 step 20** · `results/v20_product_curriculum40/screened/checkpoint-20/`
+- **V15 step 120** · `results/v15_mixed120/adapter/`
+
+The recovered V15 adapter contains 964,608 LoRA parameters and matches the
+initialization path recorded by V20. Its tensor digest and archived validation
+score of 280/300 were checked against the recovered files. The audit of the V37
+submission is recorded below.
 
 ## V37 inference replay
 
@@ -24,8 +30,14 @@ SHA-256 check and matched the official test file's ID order.
 
 See the [audit results](../evidence/v37_bf16_replay/audit.json) and
 [runtime environment](../evidence/v37_bf16_replay/environment.json).
-To repeat the audit, run `python audit_v37.py` on a CUDA GPU with native
-BF16 support.
+A second [audit from a clean checkout](../evidence/v37_clean_checkout/audit.json)
+reproduced the same validation metrics and all 600 test predictions. Its
+inference-script SHA-256 matches the GitHub script converted to Windows CRLF
+line endings. The repository now preserves LF for that script across
+checkouts. The supplied copy of the selected Kaggle submission also matched
+the archived CSV byte for byte.
+
+To repeat the audit, follow the [README instructions](../README.md#reproduce-the-v37-submission).
 
 ## Reproduction files
 

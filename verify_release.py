@@ -22,6 +22,10 @@ CHECKPOINTS = {
         "results/v20_product_curriculum40/screened/checkpoint-20",
         "696ef26fdee3a837e5120599896ef38bc88e75ca3b9f8ccc6ee7671efc2c994c",
     ),
+    "v15": (
+        "results/v15_mixed120/adapter",
+        "af911169e39963d5a80631ba26d7c21111e13c6f339d2c1cd24ff3e1b8831468",
+    ),
 }
 
 
