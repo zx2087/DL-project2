@@ -24,8 +24,14 @@ SHA-256 check and matched the official test file's ID order.
 
 See the [audit results](../evidence/v37_bf16_replay/audit.json) and
 [runtime environment](../evidence/v37_bf16_replay/environment.json).
-To repeat the audit, run `python audit_v37.py` on a CUDA GPU with native
-BF16 support.
+A second [audit from a clean checkout](../evidence/v37_clean_checkout/audit.json)
+reproduced the same validation metrics and all 600 test predictions. Its
+inference-script SHA-256 matches the GitHub script converted to Windows CRLF
+line endings. The repository now preserves LF for that script across
+checkouts. The supplied copy of the selected Kaggle submission also matched
+the archived CSV byte for byte.
+
+To repeat the audit, follow the [README instructions](../README.md#reproduce-the-v37-submission).
 
 ## Reproduction files
 

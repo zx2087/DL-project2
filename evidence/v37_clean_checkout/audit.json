@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "validation": {
+    "all": 0.94,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.82
+  },
+  "replay_matches": true,
+  "official_input_sha256": {
+    "validation.csv": "0c2139d34d23c79f4ba95cef71052e0a715ee4f5d57afa69df458c29d7916731",
+    "test.csv": "f2ecb6f6767e261ddc1e568c4621814af67b9ae1ed87b235e5419ad798da5896"
+  },
+  "adapter_sha256": "2fcc089de5a001c26bd70885721714cf79b5960b6f99c4a9f9a814fa2bb2c3ad",
+  "inference_script_sha256": "3d65f136d09cae86343911017998bedf6c15ad2f143963ea69e3e7cfe898de00",
+  "adapter_parameters": 964608,
+  "validation_matches_archived_metrics": true,
+  "replay_rows": 600
+}

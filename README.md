@@ -4,39 +4,62 @@ Captain American · Yunfei Quan, Yulong Wang, and Ze Xu
 
 We fine-tuned Qwen2.5-0.5B-Instruct on the official integer arithmetic training set. Our selected V37 checkpoint uses a mixed-rank LoRA adapter with 964,608 trainable parameters. It scored 282/300 (94.00%) on validation, with 100/100 easy, 100/100 medium, and 82/100 hard questions. The archived Kaggle file is [submission_v37_native.csv](submission_v37_native.csv), which scored 0.92777 on the public leaderboard.
 
-## Setup
+## Reproduce the V37 submission
 
-Use a BF16-capable NVIDIA GPU with a CUDA-enabled PyTorch installation. The reported V37 run used an RTX 5070 Laptop GPU. Install the pinned Python dependencies after configuring PyTorch. The audit records the actual Python, PyTorch, CUDA build, and GPU used for each replay.
+Clone the repository. The selected V37 step-80 adapter and the archived
+submission CSV are included.
 
 ```bash
-python -m pip install -r requirements.txt
+git clone https://github.com/zx2087/DL-project2.git
+cd DL-project2
 ```
 
-Download the course starter data from Kaggle or Brightspace and copy the original `train.csv`, `validation.csv`, and `test.csv` to the checkout root. The training scripts check the official training file. Run commands from the checkout root.
+Use Python 3.11 and an NVIDIA GPU with native BF16 support. The
+[verified environment](evidence/v37_bf16_replay/environment.json) used
+Python 3.11.18, PyTorch 2.7.1+cu128, and an RTX 5070 Laptop GPU. To install
+the audited PyTorch build and Python dependencies on a compatible system:
 
-## Reproduce the submission
+```bash
+python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu128
+python -m pip install -r requirements.txt safetensors==0.8.0
+```
 
-Place the selected V37 step-80 adapter at `results/v37_rollout_reuse120/reuse/checkpoint-80/`. The folder needs `adapter_model.safetensors`, `adapter_config.json`, and `v2_config.json`.
+Copy the original `validation.csv` and `test.csv` from the official course
+starter data into the checkout root. The first model load downloads
+[Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)
+from Hugging Face when it is absent from the local model cache.
+
+From the checkout root, verify the checkpoint and run the audit:
 
 ```bash
 python verify_release.py --checkpoint v37
+python audit_v37.py
+```
+
+The audit reruns validation and generates a test CSV using the original
+inference script. It saves `audit.json`, `environment.json`, `run.log`, and
+the generated outputs under a timestamped `results/v37_bf16_audit_*` folder.
+A successful run reports `"status": "passed"`, **94.00%** validation
+accuracy, and a match for all **600** archived test predictions. See the
+[clean-checkout audit](evidence/v37_clean_checkout/audit.json) and
+[package status](docs/PACKAGE_STATUS.md).
+
+For a test-only replay, run the original inference entry point and compare
+its output with the archive:
+
+```bash
 python v40_precision_check.py --precision native --submission replay_v37.csv
 python verify_release.py --replay replay_v37.csv
 ```
 
-The inference entry point uses a fixed prompt, one greedy completion per row, a 128-token cap, and batches of four. The replay uses a separate output file. SHA-256 checks the adapter file against the recorded checkpoint. The final command compares the replay and archived predictions row by row.
-
-## Record a native-BF16 audit
-
-```bash
-python audit_v37.py
-```
-
-This runs validation in native BF16, generates a fresh test CSV with the original inference entry point, and compares the 600 rows to the archive. Each run saves `environment.json`, `audit.json`, `validation.metrics.json` when validation completes, and `run.log` under a new `results/v37_bf16_audit_*` directory. A `passed` status requires both the archived validation metrics and test predictions to match. See [package status](docs/PACKAGE_STATUS.md) for the last verified state.
-
-To check a copy of the selected Kaggle submission, save the file separately and run `python verify_release.py --replay kaggle_selected.csv`. This compares its `id,answer` rows with the archive.
+The original inference path uses a fixed prompt, one greedy completion per
+question, a 128-token cap, and batches of four. To compare a local copy of
+the selected Kaggle submission, run
+`python verify_release.py --replay kaggle_selected.csv`.
 
 ## Training and evidence
+
+Copy the official `train.csv` to the checkout root for training.
 
 - [Reproduction guide](docs/REPRODUCE.md) gives the V25-to-V37 continuation and the earlier training stages.
 - [Archived-results notebook](notebooks/reproduce_results.ipynb) reads the saved run records and plots the training reward.

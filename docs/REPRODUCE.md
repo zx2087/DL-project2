@@ -1,5 +1,9 @@
 # Reproduction guide
 
+For the final V37 validation and submission replay, follow the
+[README instructions](../README.md#reproduce-the-v37-submission). This guide
+covers checkpoint verification and training.
+
 ## Checkpoint inventory
 
 The three weight digests below are from the archived experiment records or the original stage's integrity check. Each adapter directory uses `adapter_model.safetensors`, `adapter_config.json`, and `v2_config.json`.
@@ -10,7 +14,7 @@ The three weight digests below are from the archived experiment records or the o
 | V37 initialization | `results/v25_coverage300/coverage/checkpoint-200/` | `692ae2cd33219a654cdfecdae167570455e65c9072ca2fcd5f237088b6025f0b` |
 | V25 initialization | `results/v20_product_curriculum40/screened/checkpoint-20/` | `696ef26fdee3a837e5120599896ef38bc88e75ca3b9f8ccc6ee7671efc2c994c` |
 
-Run `python verify_release.py --checkpoint v37 --checkpoint v25 --checkpoint v20` to check the supplied files. An incomplete package lists missing files in `docs/PACKAGE_STATUS.md`.
+Run `python verify_release.py --checkpoint v37 --checkpoint v25 --checkpoint v20` to check the supplied files.
 
 The V37 step-40 and step-120 adapters support checking the intermediate validation results. Their archived predictions were checked with the official validation labels. `results/v37_rollout_reuse120/archived_milestones.json` lists the observed weight digests and validation counts. Step 80 is the selected submission checkpoint.
 
