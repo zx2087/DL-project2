@@ -4,8 +4,6 @@ Captain American · Yunfei Quan, Yulong Wang, and Ze Xu
 
 We fine-tuned Qwen2.5-0.5B-Instruct on the official integer arithmetic training set. Our selected V37 checkpoint uses a mixed-rank LoRA adapter with 964,608 trainable parameters. It scored 282/300 (94.00%) on validation, with 100/100 easy, 100/100 medium, and 82/100 hard questions. The archived Kaggle file is [submission_v37_native.csv](submission_v37_native.csv), which scored 0.92777 on the public leaderboard.
 
-The complete team project is maintained on `main`. This branch (`part-baseline`) contains the baseline training, reward design, arithmetic reasoning experiments, and product-focused curriculum learning scripts through V20. The training code uses LoRA adapters and explores supervised fine-tuning (SFT) and Group Relative Policy Optimization (GRPO)
-
 ## Setup
 
 Use a BF16-capable NVIDIA GPU with a CUDA-enabled PyTorch installation. The reported V37 run used an RTX 5070 Laptop GPU. Install the pinned Python dependencies after configuring PyTorch. The audit records the actual Python, PyTorch, CUDA build, and GPU used for each replay.
